@@ -2,12 +2,12 @@
 import React, { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
+import App from "./App";
 
-import PostApi from "./PostApi.jsx";
-import FitnessTrackerApp from "./FitnessTrackerApp.jsx";
+
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <FitnessTrackerApp />
+    <App/>
   </StrictMode>
 );
